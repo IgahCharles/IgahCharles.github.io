@@ -57,7 +57,7 @@
   <div class="stats">
     <div class="stat"><b>300+</b><span>learners trained in ML and data science</span></div>
     <div class="stat"><b>5</b><span>selected publications, robotics to AI ethics</span></div>
-    <div class="stat"><b>5</b><span>open data science projects on real data</span></div>
+    <div class="stat"><b>8</b><span>open data science projects on real data</span></div>
     <div class="stat"><b>1</b><span>desktop app for learning analytics</span></div>
   </div>
 
@@ -122,6 +122,36 @@
     <h2>Real data, honest methods, working code</h2>
     <p class="lead">Each project answers a business or research question end to end - data cleaning, modelling, validation, and a published report or service - with tests and continuous integration.</p>
     <div class="grid">
+      <article class="card">
+        <div class="img"><img loading="lazy" src="assets/img/creditlens.webp" alt="CreditLens dashboard with KPIs and the drivers of default risk"></div>
+        <div class="body">
+          <h3>CreditLens: credit risk, end to end</h3>
+          <p>A web app that profiles a loan book, trains and compares default models, and assesses applicants with exact score explanations and prescriptive advice - counter-offers, risk-based pricing and the smallest changes that lead to approval. Works on a phone via QR code.</p>
+          <div class="result">LightGBM AUC <b>0.949</b>; without the lender's own grade and rate still <b>0.907</b> - the application carries the signal.</div>
+          <div class="tags"><span class="tag">FastAPI</span><span class="tag">LightGBM</span><span class="tag">Explainability</span><span class="tag">Counterfactuals</span><span class="tag">Docker</span></div>
+          <div class="links"><a href="https://igahcharles.github.io/creditlens/">Tour</a><a href="https://github.com/IgahCharles/creditlens">Code</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="img"><img loading="lazy" src="assets/img/fairness.webp" alt="Share of each age band selected for promotion by history, a model and an equal-opportunity fix"></div>
+        <div class="body">
+          <h3>Who gets promoted? A fairness audit</h3>
+          <p>38,312 promotion decisions at a Nigerian company, audited by gender, age, region and marital status - then the models that would learn from them, with reweighing, fair thresholds, proxy checks and a model card.</p>
+          <div class="result">Staff aged 50+ had <b>37% lower odds</b> than equally rated 30-39s; forcing "equal opportunity" on the biased history would cut their selection to <b>3.8%</b>.</div>
+          <div class="tags"><span class="tag">Responsible AI</span><span class="tag">Fairness metrics</span><span class="tag">statsmodels</span><span class="tag">Model card</span></div>
+          <div class="links"><a href="https://igahcharles.github.io/promotion-fairness-audit/">Report</a><a href="https://github.com/IgahCharles/promotion-fairness-audit">Code</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="img"><img loading="lazy" src="assets/img/risklab.webp" alt="Daily returns and VaR forecasts during the 2008 financial crisis"></div>
+        <div class="body">
+          <h3>Portfolio and risk lab</h3>
+          <p>Six portfolio rules - from 1/N to minimum variance, risk parity and hierarchical risk parity - over 60 years of US industries with costs, and five VaR / ES models put through Kupiec, Christoffersen, Basel and Acerbi-Szekely backtests.</p>
+          <div class="result">Minimum variance: same Sharpe as 1/N with <b>11.9%</b> volatility vs 16.4%; only GARCH filtered HS passes every VaR test (<b>70</b> breaches vs 67 expected).</div>
+          <div class="tags"><span class="tag">Quant finance</span><span class="tag">GARCH</span><span class="tag">VaR / ES</span><span class="tag">Backtesting</span><span class="tag">SciPy</span></div>
+          <div class="links"><a href="https://igahcharles.github.io/portfolio-risk-lab/">Report</a><a href="https://github.com/IgahCharles/portfolio-risk-lab">Code</a></div>
+        </div>
+      </article>
       <article class="card">
         <div class="img"><img loading="lazy" src="assets/img/retail.webp" alt="RFM segments: share of customers and of revenue"></div>
         <div class="body">
@@ -267,6 +297,8 @@
       <div class="skill"><h3>Computer vision</h3><div class="tags"><span class="tag">OpenCV</span><span class="tag">YOLO</span><span class="tag">DeepLab</span><span class="tag">6D pose (PnP, EPnP)</span><span class="tag">OpenVINO</span></div></div>
       <div class="skill"><h3>Robotics</h3><div class="tags"><span class="tag">ROS 2</span><span class="tag">path planning</span><span class="tag">sensor fusion</span><span class="tag">kinematics</span><span class="tag">grasp planning</span></div></div>
       <div class="skill"><h3>Statistics and analytics</h3><div class="tags"><span class="tag">statsmodels</span><span class="tag">A/B testing</span><span class="tag">experimental design</span><span class="tag">forecasting</span><span class="tag">CLV</span></div></div>
+      <div class="skill"><h3>Risk and quant finance</h3><div class="tags"><span class="tag">portfolio optimisation</span><span class="tag">VaR / ES</span><span class="tag">GARCH</span><span class="tag">credit scoring</span><span class="tag">factor models</span></div></div>
+      <div class="skill"><h3>Responsible AI</h3><div class="tags"><span class="tag">fairness audits</span><span class="tag">bias mitigation</span><span class="tag">explainability</span><span class="tag">model cards</span><span class="tag">AI ethics</span></div></div>
       <div class="skill"><h3>Data engineering</h3><div class="tags"><span class="tag">Apache Kafka</span><span class="tag">Spark</span><span class="tag">Hadoop</span><span class="tag">PostgreSQL</span><span class="tag">dbt</span></div></div>
       <div class="skill"><h3>MLOps</h3><div class="tags"><span class="tag">Docker</span><span class="tag">FastAPI</span><span class="tag">GitHub Actions</span><span class="tag">MLflow</span><span class="tag">Weights &amp; Biases</span></div></div>
       <div class="skill"><h3>Visualisation</h3><div class="tags"><span class="tag">Tableau</span><span class="tag">Power BI</span><span class="tag">Plotly</span><span class="tag">Matplotlib</span><span class="tag">Streamlit</span></div></div>
