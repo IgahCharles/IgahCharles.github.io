@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Charles Igah - data science, analytics and teaching</title>
+<meta name="description" content="Portfolio of Charles Igah: IGAH Analytics, and open data science projects in customer analytics, experimentation, machine learning in production, forecasting and public data.">
+<meta property="og:title" content="Charles Igah - data science, analytics and teaching">
+<meta property="og:description" content="IGAH Analytics and open data science projects: customer lifetime value, A/B testing, ML in production, forecasting, World Bank data.">
+<meta property="og:image" content="https://igahcharles.github.io/assets/img/igah.webp">
+<link rel="icon" href="assets/img/igah-icon.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#">Charles <span>Igah</span></a>
+    <nav class="nav">
+      <a href="#igah">IGAH Analytics</a>
+      <a href="#projects">Projects</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <div class="role">Data science &middot; Analytics &middot; Teaching</div>
+      <h1>Hi, I'm Charles Igah. <span>I turn data into decisions</span> - and teach others to do it.</h1>
+      <p>I build data products and teach data science. I created <a href="#igah">IGAH Analytics</a>, a desktop app that takes learners from zero to hero in analytics, statistics and machine learning, and I publish reproducible analyses of real data - from customer lifetime value to A/B testing, forecasting and models in production.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">See the projects</a>
+        <a class="btn" href="https://igahcharles.github.io/igah-analytics/">Download IGAH Analytics</a>
+        <a class="btn" href="https://github.com/IgahCharles">GitHub</a>
+      </div>
+    </div>
+    <div class="portrait">
+      <img src="https://github.com/IgahCharles.png?size=480" alt="Charles Igah">
+      <div class="chip">Creator of IGAH Analytics</div>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="stat"><b>1</b><span>desktop app for learning and doing analytics</span></div>
+    <div class="stat"><b>5</b><span>end-to-end projects on real, public data</span></div>
+    <div class="stat"><b>45</b><span>automated tests across the projects</span></div>
+    <div class="stat"><b>2</b><span>open course websites</span></div>
+  </div>
+
+  <section id="igah">
+    <div class="kicker">Flagship</div>
+    <h2>IGAH Analytics</h2>
+    <p class="lead">A free Windows app that takes students and researchers from zero to hero - with plain-language results and the Python code behind every one of them.</p>
+    <div class="flagship">
+      <div>
+        <h3><img src="assets/img/igah-icon.png" alt="">IGAH Analytics 1.1</h3>
+        <ul>
+          <li><b>Learn</b>: a ten-level path with lessons, hands-on steps, quizzes and 102 curated resources</li>
+          <li><b>Designer</b>: machine learning by drag and drop, with 39 algorithms and AutoML</li>
+          <li><b>Analytics</b>: KPIs, forecasts, RFM, cohorts, market baskets, funnels</li>
+          <li><b>Experiments</b>: power analysis, randomized designs, A/B tests, ANOVA, regression - with APA reporting</li>
+          <li><b>Endpoints</b>: deploy models as web services with API keys</li>
+        </ul>
+        <div class="cta">
+          <a class="btn primary" href="https://igahcharles.github.io/igah-analytics/">Website and download</a>
+          <a class="btn" href="https://github.com/IgahCharles/igah-analytics">Release notes</a>
+        </div>
+      </div>
+      <div class="shot"><img src="assets/img/igah.webp" width="1200" height="750" alt="The IGAH Analytics Designer with a machine learning pipeline"></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="kicker">Projects</div>
+    <h2>Real data, honest methods, working code</h2>
+    <p class="lead">Each project answers a business or research question end to end - data cleaning, modelling, validation, and a published report or service - with tests and continuous integration.</p>
+    <div class="grid">
+      <article class="card">
+        <div class="img"><img loading="lazy" src="assets/img/retail.webp" alt="RFM segments: share of customers and of revenue"></div>
+        <div class="body">
+          <h3>Customer analytics for an online retailer</h3>
+          <p>One million real transactions: cleaning that nets out cancelled orders, RFM segments, cohort retention, market baskets, and customer lifetime value with BG/NBD and Gamma-Gamma models implemented from the papers.</p>
+          <div class="result">The CLV model predicted 26 weeks of purchases within <b>2%</b>; Champions are 14% of customers and <b>52%</b> of revenue.</div>
+          <div class="tags"><span class="tag">pandas</span><span class="tag">SciPy</span><span class="tag">CLV</span><span class="tag">RFM</span><span class="tag">Plotly</span></div>
+          <div class="links"><a href="https://igahcharles.github.io/retail-customer-analytics/">Dashboard</a><a href="https://github.com/IgahCharles/retail-customer-analytics">Code</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="img"><img loading="lazy" src="assets/img/abkit.webp" alt="False positive rate against the number of looks at an A/A test"></div>
+        <div class="body">
+          <h3>abkit: trustworthy A/B tests</h3>
+          <p>A tested Python library for experiments: sample size, frequentist and Bayesian decisions, sample-ratio checks, CUPED variance reduction and always-valid p-values for continuous monitoring.</p>
+          <div class="result">Peeking 50 times turns a 5% error rate into <b>34%</b>; abkit's sequential test stays under <b>4%</b>.</div>
+          <div class="tags"><span class="tag">Statistics</span><span class="tag">Experimentation</span><span class="tag">CUPED</span><span class="tag">mSPRT</span><span class="tag">CI</span></div>
+          <div class="links"><a href="https://igahcharles.github.io/abkit/">Docs</a><a href="https://github.com/IgahCharles/abkit">Code</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="img"><img loading="lazy" src="assets/img/propensity.webp" alt="Profit by share of clients called, in two periods"></div>
+        <div class="body">
+          <h3>Term-deposit propensity: from model to API</h3>
+          <p>A leakage-free model for a bank call centre, judged on future data, chosen for robustness to drift, and served as a validated FastAPI service in Docker with CI that smoke-tests the container.</p>
+          <div class="result">A random split promises AUC 0.80; on future months it is <b>0.75</b> - and targeting turns a <b>&euro;60k loss</b> into a profit.</div>
+          <div class="tags"><span class="tag">scikit-learn</span><span class="tag">FastAPI</span><span class="tag">Docker</span><span class="tag">Drift</span><span class="tag">MLOps</span></div>
+          <div class="links"><a href="https://igahcharles.github.io/term-deposit-propensity-api/">Model card</a><a href="https://github.com/IgahCharles/term-deposit-propensity-api">Code</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="img"><img loading="lazy" src="assets/img/forecasting.webp" alt="28-day forecast of daily revenue with an 80% interval"></div>
+        <div class="body">
+          <h3>Forecasting with honest backtests</h3>
+          <p>Seasonal naive, ETS, SARIMA, Theta and gradient boosting, refitted at 28 origins on retail revenue and Mauna Loa CO&#8322; - scored on accuracy and on whether their prediction intervals keep their promise.</p>
+          <div class="result">No method wins everywhere: gradient boosting wins on retail (WAPE <b>31%</b>), SARIMA on CO&#8322; (MASE <b>0.53</b>).</div>
+          <div class="tags"><span class="tag">statsmodels</span><span class="tag">Time series</span><span class="tag">Backtesting</span><span class="tag">Uncertainty</span></div>
+          <div class="links"><a href="https://igahcharles.github.io/demand-forecasting-backtests/">Report</a><a href="https://github.com/IgahCharles/demand-forecasting-backtests">Code</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="img"><img loading="lazy" src="assets/img/world.webp" alt="The Preston curve in 1990 and 2023"></div>
+        <div class="body">
+          <h3>World development, 1990-2023</h3>
+          <p>An interactive dashboard of World Bank indicators for 217 countries: an animated wealth-and-health chart, maps, trends, and the Preston curve - refreshed from the World Bank API by a GitHub Actions workflow.</p>
+          <div class="result">At the same income, people live <b>5.5 years</b> longer than in 1990; under-5 deaths fell from 75 to <b>25</b> per 1,000.</div>
+          <div class="tags"><span class="tag">Plotly</span><span class="tag">Open data</span><span class="tag">APIs</span><span class="tag">GitHub Pages</span></div>
+          <div class="links"><a href="https://igahcharles.github.io/world-development-dashboard/">Dashboard</a><a href="https://github.com/IgahCharles/world-development-dashboard">Code</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="img"><img loading="lazy" src="assets/img/retail-clv.webp" alt="Predicted against actual purchases in the holdout period"></div>
+        <div class="body">
+          <h3>More work</h3>
+          <p><a href="https://github.com/IgahCharles/Streamlit-Churn-Analysis">Customer churn with a Streamlit app</a> - four classifiers on the Telco churn data, explored in an interactive app.</p>
+          <p><a href="https://github.com/IgahCharles/Data-Engineering-project">Kafka + Spark data architecture</a> - a containerised pipeline for 1.45 million NYC taxi trips.</p>
+          <div class="tags"><span class="tag">Streamlit</span><span class="tag">Kafka</span><span class="tag">Spark</span><span class="tag">Docker Compose</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="teaching">
+    <div class="kicker">Teaching</div>
+    <h2>Courses</h2>
+    <p class="lead">Course websites, open to everyone.</p>
+    <div class="small-grid">
+      <div class="mini"><h3>Introduction to AI &amp; ML</h3><p>An AI and machine learning course for MBA students.</p><a href="https://igahcharles.github.io/AI-and-ML-Course/">Open the course &rarr;</a></div>
+      <div class="mini"><h3>Problem Solving</h3><p>A course on problem solving.</p><a href="https://igahcharles.github.io/Problem-Solving/">Open the course &rarr;</a></div>
+      <div class="mini"><h3>Learn with IGAH Analytics</h3><p>Ten levels from Zero to Hero, with quizzes, built into the app.</p><a href="https://igahcharles.github.io/igah-analytics/">Get the app &rarr;</a></div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="kicker">Skills</div>
+    <h2>Toolbox</h2>
+    <div class="skills">
+      <div class="skill"><h3>Data and analysis</h3><div class="tags"><span class="tag">Python</span><span class="tag">pandas</span><span class="tag">NumPy</span><span class="tag">SciPy</span><span class="tag">statsmodels</span></div></div>
+      <div class="skill"><h3>Machine learning</h3><div class="tags"><span class="tag">scikit-learn</span><span class="tag">gradient boosting</span><span class="tag">AutoML</span><span class="tag">model evaluation</span><span class="tag">drift</span></div></div>
+      <div class="skill"><h3>Statistics</h3><div class="tags"><span class="tag">A/B testing</span><span class="tag">experimental design</span><span class="tag">Bayesian inference</span><span class="tag">forecasting</span><span class="tag">CLV</span></div></div>
+      <div class="skill"><h3>Engineering</h3><div class="tags"><span class="tag">FastAPI</span><span class="tag">Docker</span><span class="tag">GitHub Actions</span><span class="tag">Kafka</span><span class="tag">Spark</span><span class="tag">Plotly</span><span class="tag">Streamlit</span></div></div>
+    </div>
+  </section>
+
+  <div class="contact" id="contact">
+    <div><h2>Let's talk data</h2><p>Questions about a project, IGAH Analytics or a course? Reach me on GitHub.</p></div>
+    <div class="cta" style="margin:0"><a class="btn" href="https://github.com/IgahCharles">github.com/IgahCharles</a></div>
+  </div>
+</main>
+<footer class="wrap">&copy; 2026 Charles Igah. Plain HTML and CSS, no trackers.</footer>
+</body>
+</html>
