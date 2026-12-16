@@ -60,6 +60,14 @@ h2 { font-size: clamp(28px, 3.2vw, 38px); margin: 6px 0 10px; letter-spacing: -.
 .flagship h3 img { width: 40px; height: 40px; border-radius: 10px; }
 .flagship p, .flagship li { color: var(--text-2); }
 .flagship .shot { border-radius: 14px; overflow: hidden; border: 1px solid var(--border); }
+/* live download counter for IGAH Analytics: keeps its space while loading so nothing below it jumps */
+.dl-count { display: flex; align-items: center; gap: 8px; width: fit-content; margin: 16px 0 0; padding: 6px 15px 6px 12px; border-radius: 999px;
+  background: var(--panel-2); border: 1px solid var(--border); color: var(--text-2); font-size: 14.5px; }
+.dl-count svg { width: 16px; height: 16px; flex: none; color: var(--accent); }
+.dl-count b { color: var(--text); font-weight: 700; }
+.dl-count:not(.ready) { visibility: hidden; opacity: 0; }
+.dl-count.ready { opacity: 1; transition: opacity .4s ease; }
+.dl-count[hidden] { display: none; }
 @media (max-width: 900px) { .flagship { grid-template-columns: 1fr; } }
 
 .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 24px; }
